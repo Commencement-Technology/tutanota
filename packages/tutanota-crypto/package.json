@@ -26,7 +26,7 @@
 	],
 	"dependencies": {
 		"@tutao/tutanota-error": "296.250704.1",
-		"@tutao/tutanota-utils": "296.250704.1"
+		"@tutao/tutanota-utils": "314.251111.0"
 	},
 	"devDependencies": {
 		"typescript": "5.3.3",

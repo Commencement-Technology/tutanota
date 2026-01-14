@@ -58,7 +58,7 @@
 		"pako": "2.1.0",
 		"qrcode-svg": "1.1.0",
 		"squire-rte": "2.2.7",
-		"undici": "6.19.2",
+		"undici": "6.23.0",
 		"winreg": "1.2.4"
 	},
 	"optionalDependencies": {
